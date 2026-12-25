@@ -1,0 +1,61 @@
+{
+  "id": "./",
+  "name": "GPLT Digital Skills & CPD Academy",
+  "short_name": "GPLT Academy",
+  "description": "Global Peace Let's Talk – International Youth Network Digital Skills & CPD Academy. Member verification, sequential courses, interactive assessments, and QR certificates.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "en",
+  "dir": "ltr",
+  "background_color": "#0A2540",
+  "theme_color": "#0A2540",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Training Portal",
+      "short_name": "Courses",
+      "url": "https://script.google.com/macros/s/AKfycbwCOEjBnVn-dI-n0eNzmnUTwWIsuzYJjBddeFBWYgyJIUTCtKmJHFSLEKw7ffNNqIMK/exec",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "IYN Registration",
+      "short_name": "Register",
+      "url": "https://forms.gle/RaKGrfCAtKiMTgdi9",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Verify Membership",
+      "short_name": "Verify",
+      "url": "https://script.google.com/macros/s/AKfycbyjlkP7QjJF7HOsrwuRtgzTdy1uquum0TqfhxH9Zd-7khND5ObJ2d_cGb0wnG1T3iiRhA/exec",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
